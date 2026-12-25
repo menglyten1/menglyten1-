@@ -1,10 +1,6 @@
-# My repositories!
-
 ## Hello, I'm Mengly Ten who is a First-Year Software Engineering Student!
 
-# About me
-
-# Software Engineering Student at CADT
+🎓 Software Engineering Student at CADT
 
 I'm currently building my foundation in programming, mathematics, technology, and creativity. I'm excited to learn, improve my skills, and grow as a future software engineer.
 
