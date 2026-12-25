@@ -6,7 +6,7 @@ I'm currently building my foundation in programming, mathematics, technology, an
 
 📚 What I'm Learning
 
-- 💻 Algorithm — Pseudo code & C
+- 💻 Algorithm — Pseudo code & Writing foundation program in C
 - 🤝 Soft Skills — Time management, Collaboration
 - 📐 Linear Algebra — Linear equations, Matrix, Eigenvalues and Eigenvector...
 - 🤖 Digital Literacy & AI — To use AI correctly 
