@@ -1,4 +1,4 @@
-## Hello, I'm Mengly Ten who is a First-Year Software Engineering Student!
+## Hello, I'm Mengly Ten, a First-Year Software Engineering Student!
 
 🎓 Software Engineering Student at CADT
 
